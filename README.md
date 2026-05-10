@@ -18,7 +18,7 @@ Please cite the archived Zenodo release once available:
   year         = {2026},
   publisher    = {Zenodo},
   version      = {v0.1.0},
-  doi          = {10.5281/zenodo.TODO},
+  doi          = {10.5281/zenodo.20114844},
   url          = {https://github.com/jdiazdecaro/hantavirus-surveillance-readiness}
 }
 ```
