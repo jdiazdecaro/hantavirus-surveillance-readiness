@@ -1,0 +1,82 @@
+V1
+"###################################
+"
+"########### Disclaimer ############
+"
+"This is the most recent readme publication based on all site-date combinations used during stackByTable.
+Information specific to the query, including sites and dates, has been removed. The remaining content reflects general metadata for the data product.
+"
+"##################################
+"
+"
+"
+"funded by the National Science Foundation (Awards 0653461, 0752017, 1029808, 1138160, 1246537, 1638695, 1638696,"
+1724433) and managed cooperatively by Battelle. These data are provided under the terms of the NEON data policy at
+https://www.neonscience.org/data-policy.
+DATA PRODUCT INFORMATION
+------------------------
+ID: NEON.DOM.SITE.DP1.10064.001
+"Name: Rodent pathogen status, hantavirus"
+"Description: Presence/absence of IgG antibodies to Hantaan virus (strain 76–118)  in each single rodent sample from 2014-2019. Beginning in 2020, the analytical approach was changed to detection of tick-borne diseases, and this product was superseded by Rodent pathogen status, tick-borne (DP1.10064.002)."
+NEON Science Team Supplier: Terrestrial Observation System
+"Abstract: This data product contains the quality-controlled, native sampling resolution data from NEON's testing of blood samples from individual small mammals for seroposivity to IgG antibodies to Hantaan virus (strain 76–118). Small mammal blood samples were tested for hantaviruses from 2014-2019. Beginning in 2020 rodent pathogen testing focuses on tick-borne diseases, and the data can be found in the rodent pathogen status, tick-borne data product (DP1.10064.002). The blood samples are collected as part of the mark-recapture, box trapping effort for small mammals (i.e., rodents (Rodentia) < 600 grams), with the field capture results available separately via the Small mammal box trapping data product (NEON.DP1.10072). Small mammals are sampled at regular intervals by NEON field technicians. Blood samples are collected from individuals of target species of rodents, including all species in the families Cricetidae, Muridae, and Dipodidae, if an individual weighs more than 10 grams and is in good physical condition. In a typical year, only a subset of blood samples collected will be tested, up to approximately 140 samples per NEON site, with the remaining samples archived. The sample identifiers for the blood samples allow users to link the pathogen test results provided in this data product to the field collection information, including taxonomic identification of the capture, to the Small mammal box trapping data product (NEON.DP1.10072). For additional details, see the user guide, protocols, and science design listed in the Documentation section in this data product's details webpage."
+Latency:
+"The expected time from data and/or sample collection in the field to data publication is as follows, for each of the data tables (in days) in the downloaded data package. See the Data Product User Guide for more information."
+rpt_bloodtesting:  270
+"Brief Design Description: Small mammal sampling is based on the lunar calendar, with timing of sampling constrained to occur within 10 days before or after the new moon. Typically, core sites are sampled 6 times per year, and relocatable sites 4 times per year. Small mammals are sampled using box traps (models LFA, XLK, H.B. Sherman Traps, Inc., Tallahassee, FL, USA). Box traps are arrayed in three to eight (depending on the size of the site) 10 x 10 grids with 10m spacing between traps at all sites.  Blood samples for pathogen testing are collected only once per individual per sampling bout, but an individual may be resampled in subsequent bouts. Rodent-borne pathogen status data are typically only collected on three of the mammal trapping grids at each site, with these grids designated as 'pathogen grids'. Pathogen grids are trapped for three consecutive (or nearly) nights per sampling event to facilitate the generation of robust density estimates. The remaining grids, 'diversity grids' are only sampled for one night per sampling event. Once a grid has been designated as a pathogen grid (after an initial assessment period of two years), that classification will apply for all subsequent trapping seasons for consistent, long-term data collection."
+"Brief Study Area Description: These data are collected at all NEON terrestrial sites, except for GUAN (Guanica Forest), LAJA (Lajas Experimental Station), PUUM (Puu Makaala Natural Area Reserve) and YELL (Yellowstone National Park)."
+"Keywords: Animalia, Chordata, Cricetidae, Dipodidae, Mammalia, Muridae, Rodentia, animals, antibodies, archived samples, biodiversity, disease, hantaviruses, health, mammals, material samples, mice, mouse, rats, rodents, rpt, seroprevalence, specimens, traps, vector-borne, vectors, vertebrates, voles, vouchers, zoonotic"
+Domain: D01
+DATA PACKAGE CONTENTS
+---------------------
+This folder contains the following documentation files:
+This data product contains up to 1 data tables:
+"- Term descriptions, data types, and units: NEON.D01.BART.DP1.10064.001.variables.20251204T212438Z.csv"
+rpt_bloodtesting - Rodent pathogen antibody data from external lab
+"If data are unavailable for the particular sites and dates queried, some tables may be absent."
+Basic download package definition: The basic data package includes the date and plotID on which the sample was collected along with the test result.
+"Expanded download package definition: The expanded package includes additional data fields describing the technical specifications of the batch-level analytical run, such as the positive control antibody lot number and the diluent dilution."
+FILE NAMING CONVENTIONS
+-----------------------
+NEON data files are named using a series of component abbreviations separated by periods. File naming conventions
+for NEON data files differ between NEON science teams. A file will have the same name whether it is accessed via
+NEON's data portal or API. Please visit https://www.neonscience.org/data-formats-conventions for a full description
+of the naming conventions.
+ISSUE LOG
+----------
+"This log provides a list of issues identified during data collection or processing, prior to publication"
+"of this data package. For a more recent log, please visit this data product's detail page at"
+https://data.neonscience.org/data-products/DP1.10064.001.
+Issue Date: 2022-09-15
+"Issue: Toolik Field Station required a quarantine period prior to starting work in the 2020, 2021, and 2022 field seasons to protect all personnel during the COVID-19 pandemic. This complicated NEON field scheduling logistics, which typically involves repeated travel across the state on short time frames. Consequently, NEON reduced staff traveling to Toolik and was thus unable to complete all planned sampling efforts. Missed data collection events are indicated in data records via the samplingImpractical field."
+    Date Range: 2020-03-23 to 2022-12-31
+    Location(s) Affected: TOOL
+Resolution Date: 2022-10-31
+Resolution: The quarantine policy at Toolik Field Station ended after the 2022 field season.
+Issue Date: 2021-01-06
+Issue: Safety measures to protect personnel during the COVID-19 pandemic resulted in reduced or canceled sampling activities for extended periods at NEON sites. Data availability may be reduced during this time.
+    Date Range: 2020-03-23 to 2021-12-31
+    Location(s) Affected: All
+Resolution Date: 2021-12-31
+"Resolution: The primary impact of the pandemic on observational data was reduced data collection. Training procedures and data quality reviews were maintained throughout the pandemic, although some previously in-person training was conducted virtually.  Scheduled measurements and sampling that were not carried out due to COVID-19 or any other causes are indicated in data records via the samplingImpractical data field."
+Issue Date: 2020-11-01
+"Issue: Switch to tick-borne pathogens: Hantaviruses are rare at the majority of sites, limiting the potential to detect spatio-temporal patterns in infection. In humans, there are fewer than 50 hantavirus cases in the United States each year compared to 48,000 tick-borne disease cases."
+    Date Range: 2014-01-01 to 2020-01-01
+    Location(s) Affected: All
+Resolution Date: 2020-01-02
+"Resolution: Beginning in the 2020 field season, small mammal blood samples will no longer be tested for hantaviruses. In 2020 a pilot study will be conducted such that blood samples from 5 sites will be tested for a range of tick-borne diseases, and ear samples will be tested for Borrelia burgdorferi. In the 2021 field season, the rodent-borne pathogen testing will be conducted at all NEON sites and will involve testing for tick-borne diseases, which will improve linkages between the tick and small mammal datasets. Blood samples collected in excess of our capacity to test will continue to be archived at the Biorepository and can be requested by external users for use in hantavirus studies."
+ADDITIONAL INFORMATION
+----------------------
+Queries for this data product will return data collected during the date range specified. Testing data are provided in the `rpt_bloodtesting` table in this product. Users are advised to download the Small mammal box trapping data product (DP1.10072.001) from the same date/location combinations to access relevant information about the small mammals from which these blood samples were taken (`mam_pertrapnight` table) and ancillary information about the trapping events (`mam_perplotnight` table). Data from the `rpt_bloodtesting` table can be joined to the `mam_pertrapnight` table provided in the Small mammal box trapping data product by the bloodSampleID field. Duplicates may exist where protocol and/or data entry aberrations have occurred; users should check data carefully for anomalies before joining tables.
+NEON DATA POLICY AND CITATION GUIDELINES
+----------------------------------------
+A citation statement is available in this data product's detail page at
+https://data.neonscience.org/data-products/DP1.10064.001. Please visit https://www.neonscience.org/data-policy for
+more information about NEON's data policy and citation guidelines.
+DATA QUALITY AND VERSIONING
+---------------------------
+"NEON data are initially published with a status of Provisional, in which updates to data and/or processing"
+"algorithms will occur on an as-needed basis, and query reproducibility cannot be guaranteed. Once data are published"
+"as part of a Data Release, they are no longer provisional, and are associated with a stable DOI."
+"To learn more about provisional versus released data, please visit"
+https://www.neonscience.org/data-revisions-releases.

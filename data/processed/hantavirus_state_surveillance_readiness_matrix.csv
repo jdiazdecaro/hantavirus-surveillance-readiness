@@ -1,0 +1,52 @@
+state,non_hps_hantavirus_cases_2016_2023,hps_cases_2016_2023,total_hantavirus_cases_2016_2023,hps_cases_2016_2023_numeric,non_hps_hantavirus_cases_2016_2023_numeric,total_reported_numeric_hantavirus_cases_2016_2023,hps_missing,non_hps_hantavirus_missing,n_neon_hantavirus_sites,n_neon_sites_primary_layer,n_valid_rodent_serology_tests,n_positive_rodent_serology_tests,max_site_apparent_seroprevalence,max_site_apparent_seroprevalence_primary_layer,neon_site_ids,has_any_neon_hantavirus_site,has_primary_layer_neon_site,neon_support_category,hps_burden_category_2016_2023,surveillance_alignment_category
+New Mexico,0,28,28,28,0,28,FALSE,FALSE,1,0,10,0,0,NA,JORN,TRUE,FALSE,neon_site_low_denominator_only,high_hps_burden,human_burden_without_strong_open_rodent_serology_support
+Colorado,0,27,27,27,0,27,FALSE,FALSE,4,3,650,37,0.14285714285714285,0.08776595744680851,CPER; NIWO; RMNP; STER,TRUE,TRUE,multiple_neon_serology_sites,high_hps_burden,human_burden_with_some_open_rodent_serology_support
+Arizona,1,16,17,16,1,17,FALSE,FALSE,1,1,474,0,0,0,SRER,TRUE,TRUE,limited_neon_serology_support,moderate_hps_burden,human_burden_with_some_open_rodent_serology_support
+California,5,13,18,13,5,18,FALSE,FALSE,3,3,664,10,0.05263157894736842,0.05263157894736842,SJER; SOAP; TEAK,TRUE,TRUE,multiple_neon_serology_sites,moderate_hps_burden,human_burden_with_some_open_rodent_serology_support
+Washington,NA,12,NA,12,0,12,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,moderate_hps_burden,human_burden_without_strong_open_rodent_serology_support
+Utah,0,10,10,10,0,10,FALSE,FALSE,2,2,529,24,0.06493506493506493,0.06493506493506493,MOAB; ONAQ,TRUE,TRUE,multiple_neon_serology_sites,moderate_hps_burden,human_burden_with_some_open_rodent_serology_support
+Nevada,1,10,11,10,1,11,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,moderate_hps_burden,human_burden_without_strong_open_rodent_serology_support
+Wyoming,0,6,6,6,0,6,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+North Dakota,0,5,5,5,0,5,FALSE,FALSE,3,3,1143,29,0.03263707571801567,0.03263707571801567,DCFS; NOGP; WOOD,TRUE,TRUE,multiple_neon_serology_sites,low_hps_burden,rodent_serology_support_with_low_human_burden
+Oregon,0,5,5,5,0,5,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+South Dakota,1,5,6,5,1,6,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Kansas,0,4,4,4,0,4,FALSE,FALSE,3,3,2013,25,0.02641509433962264,0.02641509433962264,KONA; KONZ; UKFS,TRUE,TRUE,multiple_neon_serology_sites,low_hps_burden,rodent_serology_support_with_low_human_burden
+Texas,1,3,4,3,1,4,FALSE,FALSE,1,1,402,19,0.0472636815920398,0.0472636815920398,CLBJ,TRUE,TRUE,limited_neon_serology_support,low_hps_burden,rodent_serology_support_with_low_human_burden
+Idaho,NA,3,NA,3,0,3,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+New York,0,3,3,3,0,3,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Oklahoma,0,2,2,2,0,2,FALSE,FALSE,1,1,159,3,0.01886792452830188,0.01886792452830188,OAES,TRUE,TRUE,limited_neon_serology_support,low_hps_burden,rodent_serology_support_with_low_human_burden
+Illinois,0,2,2,2,0,2,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Louisiana,0,2,2,2,0,2,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+New Hampshire,0,1,1,1,0,1,FALSE,FALSE,1,1,718,11,0.01532033426183844,0.01532033426183844,BART,TRUE,TRUE,limited_neon_serology_support,low_hps_burden,rodent_serology_support_with_low_human_burden
+Maryland,1,1,2,1,1,2,FALSE,FALSE,1,1,185,5,0.02702702702702703,0.02702702702702703,SERC,TRUE,TRUE,limited_neon_serology_support,low_hps_burden,rodent_serology_support_with_low_human_burden
+Delaware,0,1,1,1,0,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Iowa,0,1,1,1,0,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Michigan,1,1,2,1,1,2,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Minnesota,0,1,1,1,0,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Montana,3,1,4,1,3,4,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Pennsylvania,0,1,1,1,0,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Vermont,0,1,1,1,0,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,low_hps_burden,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Wisconsin,3,0,3,0,3,3,FALSE,FALSE,2,2,900,5,0.01015228426395939,0.01015228426395939,STEI; TREE,TRUE,TRUE,multiple_neon_serology_sites,no_reported_hps,rodent_serology_support_with_low_human_burden
+Alabama,NA,0,NA,0,0,0,FALSE,TRUE,3,3,727,7,0.01612903225806451,0.01612903225806451,DELA; LENO; TALL,TRUE,TRUE,multiple_neon_serology_sites,no_reported_hps,rodent_serology_support_with_low_human_burden
+Tennessee,0,0,0,0,0,0,FALSE,FALSE,2,2,555,9,0.02873563218390804,0.02873563218390804,GRSM; ORNL,TRUE,TRUE,multiple_neon_serology_sites,no_reported_hps,rodent_serology_support_with_low_human_burden
+Georgia,0,0,0,0,0,0,FALSE,FALSE,1,1,504,3,0.00595238095238095,0.00595238095238095,JERC,TRUE,TRUE,limited_neon_serology_support,no_reported_hps,rodent_serology_support_with_low_human_burden
+Florida,0,0,0,0,0,0,FALSE,FALSE,2,2,283,1,0.00641025641025641,0.00641025641025641,DSNY; OSBS,TRUE,TRUE,multiple_neon_serology_sites,no_reported_hps,rodent_serology_support_with_low_human_burden
+Alaska,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Arkansas,NA,0,NA,0,0,0,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Connecticut,NA,NA,NA,0,0,0,TRUE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+District of Columbia,NA,0,NA,0,0,0,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Hawaii,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Indiana,1,0,1,0,1,1,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Kentucky,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Maine,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Massachusetts,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Mississippi,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Missouri,NA,0,NA,0,0,0,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Nebraska,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+New Jersey,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+North Carolina,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Ohio,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Rhode Island,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+South Carolina,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+Virginia,NA,0,NA,0,0,0,FALSE,TRUE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support
+West Virginia,0,0,0,0,0,0,FALSE,FALSE,0,0,0,0,NA,NA,NA,FALSE,FALSE,no_neon_rodent_serology_site,no_reported_hps,low_human_burden_and_limited_or_no_open_rodent_serology_support

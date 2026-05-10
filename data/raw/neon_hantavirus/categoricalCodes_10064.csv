@@ -1,0 +1,14 @@
+name,pubCode,description,startDate,endDate
+rpt.pathogen,LCMV,LCMV,2012-01-01T00:00:00Z,NA
+rpt.pathogen,Pneumonia virus mous,Pneumonia virus mous,2012-01-01T00:00:00Z,NA
+rpt.pathogen,"Reovirus 1,2,3","Reovirus 1,2,3",2012-01-01T00:00:00Z,NA
+rpt.pathogen,Sendai virus,Sendai virus,2012-01-01T00:00:00Z,NA
+rpt.pathogen,SV5,SV5,2012-01-01T00:00:00Z,NA
+rpt.pathogen,Hantaan virus,Hantaan virus,2012-01-01T00:00:00Z,NA
+rpt.sampleCondition,OK,No known compromise,2012-01-01T00:00:00Z,NA
+rpt.sampleCondition,Quantity not sufficient,Quantity not sufficient,2012-01-01T00:00:00Z,NA
+rpt.sampleCondition,Other,Other,2012-01-01T00:00:00Z,NA
+rpt.testProtocolVersion,VRL_Pathogen_Testing_04-06-03-2007-01,VRL_Pathogen_Testing_04-06-03-2007-01,2012-01-01T00:00:00Z,NA
+rpt.testProtocolVersion,VRL_Pathogen_Testing_04-06-03-2006-01,VRL_Pathogen_Testing_04-06-03-2006-01,2012-01-01T00:00:00Z,NA
+rpt.testResult,Negative,Negative,2012-01-01T00:00:00Z,NA
+rpt.testResult,Positive,Positive,2012-01-01T00:00:00Z,NA

@@ -1,0 +1,22 @@
+# R / RStudio
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj.user
+
+# macOS / system files
+.DS_Store
+Thumbs.db
+
+# renv local library/cache
+renv/library/
+renv/staging/
+
+# Local credentials and tokens
+.Renviron
+.env
+
+# Temporary files
+*.tmp
+*.log

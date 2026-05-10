@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Gaps in Public Hantavirus Surveillance Data for Spillover Forecasting, United States: Analysis Code"
+authors:
+  - given-names: J.
+    family-names: Diaz-Decaro
+    affiliation: "Black Swan Causal Labs, LLC"
+    orcid: "https://orcid.org/0000-0001-6487-2113"
+type: software
+version: v0.1.0
+date-released: "2026-05-10"
+repository-code: "https://github.com/jdiazdecaro/hantavirus-surveillance-readiness"
+license: MIT
+doi: "10.5281/zenodo.TODO"  # TODO: fill in after first Zenodo release
+keywords:
+  - hantavirus
+  - surveillance
+  - data readiness
+  - spillover
+  - NEON
+  - CDC WONDER
+  - reproducible research

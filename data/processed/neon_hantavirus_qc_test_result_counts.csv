@@ -1,0 +1,4 @@
+testPathogenName,sampleCondition,testResult,result_category,n
+Hantaan virus,OK,Negative,negative,13748
+Hantaan virus,Quantity not sufficient,NA,missing_or_not_tested,1814
+Hantaan virus,OK,Positive,positive,296

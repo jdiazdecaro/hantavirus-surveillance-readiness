@@ -1,0 +1,35 @@
+table,fieldName,description,dataType,units,parserToCreate,entryValidationRulesParser,entryValidationRulesForm
+rpt_bloodtesting,uid,Unique ID within NEON database; an identifier for the record,string,NA,[CREATE_UID],[REQUIRE],NA
+rpt_bloodtesting,laboratoryName,Name of the laboratory or facility that is processing the sample,string,NA,[DEFAULT_TO_LAB_LOGGED_IN],[REQUIRE],NA
+rpt_bloodtesting,plotID,Plot identifier (NEON site code_XXX),string,NA,[DERIVE_FROM_SAMPLE_TREE('mam_pertrapnight_in.bloodSampleID')],[NAMED_LOCATION_TYPE('OS Plot - mam')][REQUIRE],NA
+rpt_bloodtesting,setDate,Date that trap was set,dateTime,NA,[DERIVE_FROM_SAMPLE_TREE('mam_pertrapnight_in.bloodSampleID')],[REQUIRE],NA
+rpt_bloodtesting,collectDate,Date of the collection event,dateTime,NA,[DERIVE_FROM_SAMPLE_TREE('mam_pertrapnight_in.bloodSampleID')],[REQUIRE],NA
+rpt_bloodtesting,testedDate,Date test was conducted,dateTime,NA,[CONVERT_TO_UTC(laboratoryName)],[GREATER_THAN_OR_EQUAL_TO (collectDate)][LESS_THAN_OR_EQUAL_TO(NOW+24hr)],NA
+rpt_bloodtesting,bloodSampleID,Unique identifier for the blood sample,string,NA,NA,[REQUIRE][EXISTS][ASCII],NA
+rpt_bloodtesting,bloodSampleBarcode,Barcode of the blood sample,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,bloodSampleFate,Fate of the blood sample,string,NA,[DEFAULT_TO('processed')][LOV],NA,NA
+rpt_bloodtesting,sampleCondition,Condition of a sample,string,NA,"[IF rawTestResult <: ('QNS','Quantity not sufficient'), 'QNS'][IF rawTestResult <: ('POSITIVE **','Positive','NEGATIVE','Negative'), 'OK'][IF !(rawTestResult <: ('QNS','Quantity not sufficient','POSITIVE **','Positive','NEGATIVE','Negative')), DEFAULT_TO('Other')][LOV]",NA,NA
+rpt_bloodtesting,internalLabID,Internal identifier used by the external facility,string,NA,NA,[ASCII][DOES_NOT_EXIST][REQUIRE],NA
+rpt_bloodtesting,internalLabBarcode,Barcode of a subsample with internalLabID,string,NA,NA,NA,NA
+rpt_bloodtesting,internalLabFate,Fate of a subsample with internalLabID,string,NA,[DEFAULT_TO('processed')][LOV],NA,NA
+rpt_bloodtesting,testPathogenName,The name of the pathogen,string,NA,[LOV],[REQUIRE],NA
+rpt_bloodtesting,testResult,Result of the test,string,NA,"[IF rawTestResult <: ('POSITIVE **','Positive','NEGATIVE','Negative'), DEFAULT_TO(rawTestResult)][LOV]",NA,NA
+rpt_bloodtesting,rawTestResult,Test result code or value returned from lab,string,NA,[LOV],[REQUIRE],NA
+rpt_bloodtesting,testProtocolVersion,The protocol version used to test the sample,string,NA,[LOV],NA,NA
+rpt_bloodtesting,remarks,Technician notes; free text comments accompanying the record,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,dataQF,Data quality flag,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,netOpticalDensity,Quantitative comparison of sample against standard curve,real,NA,NA,NA,NA
+rpt_bloodtesting,agWellOpticalDensity,Antigen well optical density value,real,NA,NA,[ASCII],NA
+rpt_bloodtesting,cAgWellOpticalDensity,Control antigen well optical density value,real,NA,NA,[ASCII],NA
+rpt_bloodtesting,batchID,Identifier for batch or analytical run,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,posAbLot,Positive control antibody lot number,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,negAbLot,Negative control antibody lot number,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,diluentLot,Sample diluent lot number (skim milk),string,NA,NA,[ASCII],NA
+rpt_bloodtesting,conjugateLot,ELISA conjugate lot number (rat/peromyscus),string,NA,NA,[ASCII],NA
+rpt_bloodtesting,substrateLot,ELISA substrate lot number,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,posAbDilution,Positive control antibody dilution (based on plate production QC),string,NA,NA,[ASCII],NA
+rpt_bloodtesting,negAbDilution,Negative control antibody dilution,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,diluentDilution,Diluent (skim milk) stock concentration,string,NA,NA,[ASCII],NA
+rpt_bloodtesting,conjugateDilution,Recommended use dilution based off of manufacturer product sheet (rat/peromyscus),string,NA,NA,[ASCII],NA
+rpt_bloodtesting,substrateTime,How long the substrate has been added to the plate before the plate is analyzed,real,minute,NA,[ASCII],NA
+rpt_bloodtesting,plateLot,ELISA plate lot number,string,NA,NA,[ASCII],NA

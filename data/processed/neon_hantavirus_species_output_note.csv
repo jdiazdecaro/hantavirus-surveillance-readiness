@@ -1,0 +1,2 @@
+output,status,reason
+neon_hantavirus_site_species_year_seroprevalence.csv,not_created,"rpt_bloodtesting.csv does not include scientificName, taxonID, species, or individualID fields. Species-specific seroprevalence requires linkage to a NEON small mammal capture/sample metadata table."

@@ -1,0 +1,929 @@
+disease,year,state,case_count,any_not_reportable,any_not_available,raw_geography_rows,raw_case_values
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Arizona,1,FALSE,FALSE,Arizona,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,California,0,FALSE,FALSE,California,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Indiana,1,FALSE,FALSE,Indiana,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Kansas,NA,TRUE,FALSE,Kansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Michigan,1,FALSE,FALSE,Michigan,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Montana,1,FALSE,FALSE,Montana,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Wisconsin,2,FALSE,FALSE,Wisconsin,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2016,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,California,1,FALSE,FALSE,California,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Kansas,NA,TRUE,FALSE,Kansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Wisconsin,1,FALSE,FALSE,Wisconsin,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2017,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,California,1,FALSE,FALSE,California,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Kansas,0,FALSE,FALSE,Kansas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Texas,1,FALSE,FALSE,Texas,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2018,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,California,1,FALSE,FALSE,California,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Kansas,NA,TRUE,FALSE,Kansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Maryland,1,FALSE,FALSE,Maryland,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,South Dakota,1,FALSE,FALSE,South Dakota,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2019,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,California,2,FALSE,FALSE,California,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Kansas,0,FALSE,FALSE,Kansas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2020,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,California,0,FALSE,FALSE,California,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Kansas,0,FALSE,FALSE,Kansas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Montana,2,FALSE,FALSE,Montana,2
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2021,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,California,0,FALSE,FALSE,California,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Kansas,0,FALSE,FALSE,Kansas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Nevada,0,FALSE,FALSE,Nevada,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Oklahoma,NA,TRUE,FALSE,Oklahoma,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2022,Wyoming,0,FALSE,FALSE,Wyoming,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Alabama,NA,TRUE,FALSE,Alabama,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Alaska,0,FALSE,FALSE,Alaska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,American Samoa,0,FALSE,FALSE,American Samoa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Arizona,0,FALSE,FALSE,Arizona,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Arkansas,NA,TRUE,FALSE,Arkansas,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,California,0,FALSE,FALSE,California,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Colorado,0,FALSE,FALSE,Colorado,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Delaware,0,FALSE,FALSE,Delaware,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,District of Columbia,NA,TRUE,FALSE,District of Columbia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Florida,0,FALSE,FALSE,Florida,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Georgia,0,FALSE,FALSE,Georgia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Guam,0,FALSE,FALSE,Guam,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Hawaii,0,FALSE,FALSE,Hawaii,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Idaho,NA,TRUE,FALSE,Idaho,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Illinois,0,FALSE,FALSE,Illinois,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Indiana,0,FALSE,FALSE,Indiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Iowa,0,FALSE,FALSE,Iowa,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Kansas,0,FALSE,FALSE,Kansas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Kentucky,0,FALSE,FALSE,Kentucky,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Louisiana,0,FALSE,FALSE,Louisiana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Maine,0,FALSE,FALSE,Maine,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Maryland,0,FALSE,FALSE,Maryland,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Michigan,0,FALSE,FALSE,Michigan,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Minnesota,0,FALSE,FALSE,Minnesota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Mississippi,0,FALSE,FALSE,Mississippi,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Missouri,NA,TRUE,FALSE,Missouri,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Montana,0,FALSE,FALSE,Montana,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Nebraska,0,FALSE,FALSE,Nebraska,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Nevada,1,FALSE,FALSE,Nevada,1
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,New Jersey,0,FALSE,FALSE,New Jersey,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,New Mexico,0,FALSE,FALSE,New Mexico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,North Carolina,0,FALSE,FALSE,North Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,North Dakota,0,FALSE,FALSE,North Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Ohio,0,FALSE,FALSE,Ohio,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Oregon,0,FALSE,FALSE,Oregon,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,South Carolina,0,FALSE,FALSE,South Carolina,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,South Dakota,0,FALSE,FALSE,South Dakota,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Tennessee,0,FALSE,FALSE,Tennessee,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Territories,0,FALSE,FALSE,Territories,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Texas,0,FALSE,FALSE,Texas,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Utah,0,FALSE,FALSE,Utah,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Vermont,0,FALSE,FALSE,Vermont,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Virginia,NA,TRUE,FALSE,Virginia,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Washington,NA,TRUE,FALSE,Washington,NA
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,West Virginia,0,FALSE,FALSE,West Virginia,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+"Hantavirus infection, non-hantavirus pulmonary syndrome",2023,Wyoming,0,FALSE,FALSE,Wyoming,0
+Hantavirus pulmonary syndrome,2016,Alabama,NA,TRUE,FALSE,Alabama,NA
+Hantavirus pulmonary syndrome,2016,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2016,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2016,Arizona,3,FALSE,FALSE,Arizona,3
+Hantavirus pulmonary syndrome,2016,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2016,California,1,FALSE,FALSE,California,1
+Hantavirus pulmonary syndrome,2016,Colorado,11,FALSE,FALSE,Colorado,11
+Hantavirus pulmonary syndrome,2016,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2016,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2016,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2016,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2016,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2016,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2016,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2016,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2016,Idaho,0,FALSE,FALSE,Idaho,0
+Hantavirus pulmonary syndrome,2016,Illinois,1,FALSE,FALSE,Illinois,1
+Hantavirus pulmonary syndrome,2016,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2016,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2016,Kansas,0,FALSE,FALSE,Kansas,0
+Hantavirus pulmonary syndrome,2016,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2016,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2016,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2016,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2016,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2016,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2016,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2016,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2016,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2016,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2016,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2016,Nevada,0,FALSE,FALSE,Nevada,0
+Hantavirus pulmonary syndrome,2016,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2016,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2016,New Mexico,8,FALSE,FALSE,New Mexico,8
+Hantavirus pulmonary syndrome,2016,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2016,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+Hantavirus pulmonary syndrome,2016,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2016,North Dakota,1,FALSE,FALSE,North Dakota,1
+Hantavirus pulmonary syndrome,2016,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2016,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2016,Oregon,1,FALSE,FALSE,Oregon,1
+Hantavirus pulmonary syndrome,2016,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2016,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2016,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2016,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2016,South Dakota,0,FALSE,FALSE,South Dakota,0
+Hantavirus pulmonary syndrome,2016,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2016,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2016,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2016,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2016,Utah,2,FALSE,FALSE,Utah,2
+Hantavirus pulmonary syndrome,2016,Vermont,1,FALSE,FALSE,Vermont,1
+Hantavirus pulmonary syndrome,2016,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2016,Washington,1,FALSE,FALSE,Washington,1
+Hantavirus pulmonary syndrome,2016,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2016,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2016,Wyoming,1,FALSE,FALSE,Wyoming,1
+Hantavirus pulmonary syndrome,2017,Alabama,NA,TRUE,FALSE,Alabama,NA
+Hantavirus pulmonary syndrome,2017,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2017,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2017,Arizona,2,FALSE,FALSE,Arizona,2
+Hantavirus pulmonary syndrome,2017,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2017,California,3,FALSE,FALSE,California,3
+Hantavirus pulmonary syndrome,2017,Colorado,4,FALSE,FALSE,Colorado,4
+Hantavirus pulmonary syndrome,2017,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2017,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2017,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2017,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2017,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2017,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2017,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2017,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2017,Idaho,0,FALSE,FALSE,Idaho,0
+Hantavirus pulmonary syndrome,2017,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2017,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2017,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2017,Kansas,1,FALSE,FALSE,Kansas,1
+Hantavirus pulmonary syndrome,2017,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2017,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2017,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2017,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2017,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2017,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2017,Minnesota,1,FALSE,FALSE,Minnesota,1
+Hantavirus pulmonary syndrome,2017,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2017,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2017,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2017,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2017,Nevada,3,FALSE,FALSE,Nevada,3
+Hantavirus pulmonary syndrome,2017,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2017,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2017,New Mexico,5,FALSE,FALSE,New Mexico,5
+Hantavirus pulmonary syndrome,2017,New York,2,FALSE,FALSE,New York (excluding New York City); New York City,2
+Hantavirus pulmonary syndrome,2017,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+Hantavirus pulmonary syndrome,2017,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2017,North Dakota,0,FALSE,FALSE,North Dakota,0
+Hantavirus pulmonary syndrome,2017,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2017,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2017,Oregon,1,FALSE,FALSE,Oregon,1
+Hantavirus pulmonary syndrome,2017,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2017,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2017,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2017,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2017,South Dakota,1,FALSE,FALSE,South Dakota,1
+Hantavirus pulmonary syndrome,2017,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2017,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2017,Texas,2,FALSE,FALSE,Texas,2
+Hantavirus pulmonary syndrome,2017,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2017,Utah,2,FALSE,FALSE,Utah,2
+Hantavirus pulmonary syndrome,2017,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2017,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2017,Washington,5,FALSE,FALSE,Washington,5
+Hantavirus pulmonary syndrome,2017,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2017,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2017,Wyoming,1,FALSE,FALSE,Wyoming,1
+Hantavirus pulmonary syndrome,2018,Alabama,NA,TRUE,FALSE,Alabama,NA
+Hantavirus pulmonary syndrome,2018,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2018,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2018,Arizona,0,FALSE,FALSE,Arizona,0
+Hantavirus pulmonary syndrome,2018,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2018,California,4,FALSE,FALSE,California,4
+Hantavirus pulmonary syndrome,2018,Colorado,5,FALSE,FALSE,Colorado,5
+Hantavirus pulmonary syndrome,2018,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2018,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2018,Delaware,1,FALSE,FALSE,Delaware,1
+Hantavirus pulmonary syndrome,2018,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2018,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2018,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2018,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2018,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2018,Idaho,1,FALSE,FALSE,Idaho,1
+Hantavirus pulmonary syndrome,2018,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2018,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2018,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2018,Kansas,0,FALSE,FALSE,Kansas,0
+Hantavirus pulmonary syndrome,2018,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2018,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2018,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2018,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2018,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2018,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2018,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2018,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2018,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2018,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2018,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2018,Nevada,0,FALSE,FALSE,Nevada,0
+Hantavirus pulmonary syndrome,2018,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2018,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2018,New Mexico,0,FALSE,FALSE,New Mexico,0
+Hantavirus pulmonary syndrome,2018,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2018,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+Hantavirus pulmonary syndrome,2018,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2018,North Dakota,1,FALSE,FALSE,North Dakota,1
+Hantavirus pulmonary syndrome,2018,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2018,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2018,Oregon,1,FALSE,FALSE,Oregon,1
+Hantavirus pulmonary syndrome,2018,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2018,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2018,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2018,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2018,South Dakota,0,FALSE,FALSE,South Dakota,0
+Hantavirus pulmonary syndrome,2018,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2018,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2018,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2018,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2018,Utah,1,FALSE,FALSE,Utah,1
+Hantavirus pulmonary syndrome,2018,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2018,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2018,Washington,2,FALSE,FALSE,Washington,2
+Hantavirus pulmonary syndrome,2018,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2018,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2018,Wyoming,2,FALSE,FALSE,Wyoming,2
+Hantavirus pulmonary syndrome,2019,Alabama,0,FALSE,FALSE,Alabama,0
+Hantavirus pulmonary syndrome,2019,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2019,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2019,Arizona,0,FALSE,FALSE,Arizona,0
+Hantavirus pulmonary syndrome,2019,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2019,California,3,FALSE,FALSE,California,3
+Hantavirus pulmonary syndrome,2019,Colorado,1,FALSE,FALSE,Colorado,1
+Hantavirus pulmonary syndrome,2019,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2019,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2019,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2019,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2019,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2019,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2019,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2019,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2019,Idaho,1,FALSE,FALSE,Idaho,1
+Hantavirus pulmonary syndrome,2019,Illinois,1,FALSE,FALSE,Illinois,1
+Hantavirus pulmonary syndrome,2019,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2019,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2019,Kansas,0,FALSE,FALSE,Kansas,0
+Hantavirus pulmonary syndrome,2019,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2019,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2019,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2019,Maryland,1,FALSE,FALSE,Maryland,1
+Hantavirus pulmonary syndrome,2019,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2019,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2019,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2019,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2019,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2019,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2019,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2019,Nevada,2,FALSE,FALSE,Nevada,2
+Hantavirus pulmonary syndrome,2019,New Hampshire,1,FALSE,FALSE,New Hampshire,1
+Hantavirus pulmonary syndrome,2019,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2019,New Mexico,3,FALSE,FALSE,New Mexico,3
+Hantavirus pulmonary syndrome,2019,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2019,Non-U.S. Residents,NA,FALSE,TRUE,Non-U.S. Residents,NA
+Hantavirus pulmonary syndrome,2019,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2019,North Dakota,0,FALSE,FALSE,North Dakota,0
+Hantavirus pulmonary syndrome,2019,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2019,Oklahoma,1,FALSE,FALSE,Oklahoma,1
+Hantavirus pulmonary syndrome,2019,Oregon,0,FALSE,FALSE,Oregon,0
+Hantavirus pulmonary syndrome,2019,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2019,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2019,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2019,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2019,South Dakota,2,FALSE,FALSE,South Dakota,2
+Hantavirus pulmonary syndrome,2019,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2019,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2019,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2019,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2019,Utah,1,FALSE,FALSE,Utah,1
+Hantavirus pulmonary syndrome,2019,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2019,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2019,Washington,1,FALSE,FALSE,Washington,1
+Hantavirus pulmonary syndrome,2019,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2019,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2019,Wyoming,0,FALSE,FALSE,Wyoming,0
+Hantavirus pulmonary syndrome,2020,Alabama,0,FALSE,FALSE,Alabama,0
+Hantavirus pulmonary syndrome,2020,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2020,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2020,Arizona,4,FALSE,FALSE,Arizona,4
+Hantavirus pulmonary syndrome,2020,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2020,California,0,FALSE,FALSE,California,0
+Hantavirus pulmonary syndrome,2020,Colorado,1,FALSE,FALSE,Colorado,1
+Hantavirus pulmonary syndrome,2020,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2020,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2020,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2020,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2020,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2020,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2020,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2020,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2020,Idaho,0,FALSE,FALSE,Idaho,0
+Hantavirus pulmonary syndrome,2020,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2020,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2020,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2020,Kansas,2,FALSE,FALSE,Kansas,2
+Hantavirus pulmonary syndrome,2020,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2020,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2020,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2020,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2020,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2020,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2020,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2020,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2020,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2020,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2020,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2020,Nevada,1,FALSE,FALSE,Nevada,1
+Hantavirus pulmonary syndrome,2020,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2020,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2020,New Mexico,1,FALSE,FALSE,New Mexico,1
+Hantavirus pulmonary syndrome,2020,New York,1,FALSE,FALSE,New York (excluding New York City); New York City,1
+Hantavirus pulmonary syndrome,2020,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+Hantavirus pulmonary syndrome,2020,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2020,North Dakota,0,FALSE,FALSE,North Dakota,0
+Hantavirus pulmonary syndrome,2020,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2020,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2020,Oregon,1,FALSE,FALSE,Oregon,1
+Hantavirus pulmonary syndrome,2020,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2020,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2020,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2020,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2020,South Dakota,1,FALSE,FALSE,South Dakota,1
+Hantavirus pulmonary syndrome,2020,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2020,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2020,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2020,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2020,Utah,1,FALSE,FALSE,Utah,1
+Hantavirus pulmonary syndrome,2020,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2020,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2020,Washington,0,FALSE,FALSE,Washington,0
+Hantavirus pulmonary syndrome,2020,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2020,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2020,Wyoming,1,FALSE,FALSE,Wyoming,1
+Hantavirus pulmonary syndrome,2021,Alabama,0,FALSE,FALSE,Alabama,0
+Hantavirus pulmonary syndrome,2021,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2021,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2021,Arizona,0,FALSE,FALSE,Arizona,0
+Hantavirus pulmonary syndrome,2021,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2021,California,1,FALSE,FALSE,California,1
+Hantavirus pulmonary syndrome,2021,Colorado,3,FALSE,FALSE,Colorado,3
+Hantavirus pulmonary syndrome,2021,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2021,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2021,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2021,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2021,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2021,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2021,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2021,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2021,Idaho,0,FALSE,FALSE,Idaho,0
+Hantavirus pulmonary syndrome,2021,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2021,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2021,Iowa,1,FALSE,FALSE,Iowa,1
+Hantavirus pulmonary syndrome,2021,Kansas,1,FALSE,FALSE,Kansas,1
+Hantavirus pulmonary syndrome,2021,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2021,Louisiana,0,FALSE,FALSE,Louisiana,0
+Hantavirus pulmonary syndrome,2021,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2021,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2021,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2021,Michigan,1,FALSE,FALSE,Michigan,1
+Hantavirus pulmonary syndrome,2021,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2021,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2021,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2021,Montana,1,FALSE,FALSE,Montana,1
+Hantavirus pulmonary syndrome,2021,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2021,Nevada,1,FALSE,FALSE,Nevada,1
+Hantavirus pulmonary syndrome,2021,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2021,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2021,New Mexico,1,FALSE,FALSE,New Mexico,1
+Hantavirus pulmonary syndrome,2021,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2021,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+Hantavirus pulmonary syndrome,2021,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2021,North Dakota,2,FALSE,FALSE,North Dakota,2
+Hantavirus pulmonary syndrome,2021,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2021,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2021,Oregon,0,FALSE,FALSE,Oregon,0
+Hantavirus pulmonary syndrome,2021,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2021,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2021,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2021,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2021,South Dakota,0,FALSE,FALSE,South Dakota,0
+Hantavirus pulmonary syndrome,2021,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2021,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2021,Texas,1,FALSE,FALSE,Texas,1
+Hantavirus pulmonary syndrome,2021,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2021,Utah,0,FALSE,FALSE,Utah,0
+Hantavirus pulmonary syndrome,2021,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2021,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2021,Washington,1,FALSE,FALSE,Washington,1
+Hantavirus pulmonary syndrome,2021,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2021,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2021,Wyoming,0,FALSE,FALSE,Wyoming,0
+Hantavirus pulmonary syndrome,2022,Alabama,0,FALSE,FALSE,Alabama,0
+Hantavirus pulmonary syndrome,2022,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2022,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2022,Arizona,1,FALSE,FALSE,Arizona,1
+Hantavirus pulmonary syndrome,2022,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2022,California,0,FALSE,FALSE,California,0
+Hantavirus pulmonary syndrome,2022,Colorado,0,FALSE,FALSE,Colorado,0
+Hantavirus pulmonary syndrome,2022,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2022,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2022,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2022,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2022,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2022,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2022,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2022,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2022,Idaho,0,FALSE,FALSE,Idaho,0
+Hantavirus pulmonary syndrome,2022,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2022,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2022,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2022,Kansas,0,FALSE,FALSE,Kansas,0
+Hantavirus pulmonary syndrome,2022,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2022,Louisiana,1,FALSE,FALSE,Louisiana,1
+Hantavirus pulmonary syndrome,2022,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2022,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2022,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2022,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2022,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2022,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2022,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2022,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2022,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2022,Nevada,1,FALSE,FALSE,Nevada,1
+Hantavirus pulmonary syndrome,2022,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2022,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2022,New Mexico,3,FALSE,FALSE,New Mexico,3
+Hantavirus pulmonary syndrome,2022,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2022,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+Hantavirus pulmonary syndrome,2022,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2022,North Dakota,1,FALSE,FALSE,North Dakota,1
+Hantavirus pulmonary syndrome,2022,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2022,Oklahoma,1,FALSE,FALSE,Oklahoma,1
+Hantavirus pulmonary syndrome,2022,Oregon,0,FALSE,FALSE,Oregon,0
+Hantavirus pulmonary syndrome,2022,Pennsylvania,0,FALSE,FALSE,Pennsylvania,0
+Hantavirus pulmonary syndrome,2022,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2022,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2022,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2022,South Dakota,1,FALSE,FALSE,South Dakota,1
+Hantavirus pulmonary syndrome,2022,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2022,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2022,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2022,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2022,Utah,1,FALSE,FALSE,Utah,1
+Hantavirus pulmonary syndrome,2022,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2022,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2022,Washington,0,FALSE,FALSE,Washington,0
+Hantavirus pulmonary syndrome,2022,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2022,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2022,Wyoming,1,FALSE,FALSE,Wyoming,1
+Hantavirus pulmonary syndrome,2023,Alabama,0,FALSE,FALSE,Alabama,0
+Hantavirus pulmonary syndrome,2023,Alaska,0,FALSE,FALSE,Alaska,0
+Hantavirus pulmonary syndrome,2023,American Samoa,NA,TRUE,FALSE,American Samoa,NA
+Hantavirus pulmonary syndrome,2023,Arizona,6,FALSE,FALSE,Arizona,6
+Hantavirus pulmonary syndrome,2023,Arkansas,0,FALSE,FALSE,Arkansas,0
+Hantavirus pulmonary syndrome,2023,California,1,FALSE,FALSE,California,1
+Hantavirus pulmonary syndrome,2023,Colorado,2,FALSE,FALSE,Colorado,2
+Hantavirus pulmonary syndrome,2023,Commonwealth of Northern Mariana Islands,0,FALSE,FALSE,Commonwealth of Northern Mariana Islands,0
+Hantavirus pulmonary syndrome,2023,Connecticut,NA,TRUE,FALSE,Connecticut,NA
+Hantavirus pulmonary syndrome,2023,Delaware,0,FALSE,FALSE,Delaware,0
+Hantavirus pulmonary syndrome,2023,District of Columbia,0,FALSE,FALSE,District of Columbia,0
+Hantavirus pulmonary syndrome,2023,Florida,0,FALSE,FALSE,Florida,0
+Hantavirus pulmonary syndrome,2023,Georgia,0,FALSE,FALSE,Georgia,0
+Hantavirus pulmonary syndrome,2023,Guam,NA,TRUE,FALSE,Guam,NA
+Hantavirus pulmonary syndrome,2023,Hawaii,0,FALSE,FALSE,Hawaii,0
+Hantavirus pulmonary syndrome,2023,Idaho,1,FALSE,FALSE,Idaho,1
+Hantavirus pulmonary syndrome,2023,Illinois,0,FALSE,FALSE,Illinois,0
+Hantavirus pulmonary syndrome,2023,Indiana,0,FALSE,FALSE,Indiana,0
+Hantavirus pulmonary syndrome,2023,Iowa,0,FALSE,FALSE,Iowa,0
+Hantavirus pulmonary syndrome,2023,Kansas,0,FALSE,FALSE,Kansas,0
+Hantavirus pulmonary syndrome,2023,Kentucky,0,FALSE,FALSE,Kentucky,0
+Hantavirus pulmonary syndrome,2023,Louisiana,1,FALSE,FALSE,Louisiana,1
+Hantavirus pulmonary syndrome,2023,Maine,0,FALSE,FALSE,Maine,0
+Hantavirus pulmonary syndrome,2023,Maryland,0,FALSE,FALSE,Maryland,0
+Hantavirus pulmonary syndrome,2023,Massachusetts,0,FALSE,FALSE,Massachusetts,0
+Hantavirus pulmonary syndrome,2023,Michigan,0,FALSE,FALSE,Michigan,0
+Hantavirus pulmonary syndrome,2023,Minnesota,0,FALSE,FALSE,Minnesota,0
+Hantavirus pulmonary syndrome,2023,Mississippi,0,FALSE,FALSE,Mississippi,0
+Hantavirus pulmonary syndrome,2023,Missouri,0,FALSE,FALSE,Missouri,0
+Hantavirus pulmonary syndrome,2023,Montana,0,FALSE,FALSE,Montana,0
+Hantavirus pulmonary syndrome,2023,Nebraska,0,FALSE,FALSE,Nebraska,0
+Hantavirus pulmonary syndrome,2023,Nevada,2,FALSE,FALSE,Nevada,2
+Hantavirus pulmonary syndrome,2023,New Hampshire,0,FALSE,FALSE,New Hampshire,0
+Hantavirus pulmonary syndrome,2023,New Jersey,0,FALSE,FALSE,New Jersey,0
+Hantavirus pulmonary syndrome,2023,New Mexico,7,FALSE,FALSE,New Mexico,7
+Hantavirus pulmonary syndrome,2023,New York,0,FALSE,FALSE,New York (excluding New York City); New York City,0
+Hantavirus pulmonary syndrome,2023,Non-U.S. Residents,0,FALSE,FALSE,Non-U.S. Residents,0
+Hantavirus pulmonary syndrome,2023,North Carolina,0,FALSE,FALSE,North Carolina,0
+Hantavirus pulmonary syndrome,2023,North Dakota,0,FALSE,FALSE,North Dakota,0
+Hantavirus pulmonary syndrome,2023,Ohio,0,FALSE,FALSE,Ohio,0
+Hantavirus pulmonary syndrome,2023,Oklahoma,0,FALSE,FALSE,Oklahoma,0
+Hantavirus pulmonary syndrome,2023,Oregon,1,FALSE,FALSE,Oregon,1
+Hantavirus pulmonary syndrome,2023,Pennsylvania,1,FALSE,FALSE,Pennsylvania,1
+Hantavirus pulmonary syndrome,2023,Puerto Rico,0,FALSE,FALSE,Puerto Rico,0
+Hantavirus pulmonary syndrome,2023,Rhode Island,0,FALSE,FALSE,Rhode Island,0
+Hantavirus pulmonary syndrome,2023,South Carolina,0,FALSE,FALSE,South Carolina,0
+Hantavirus pulmonary syndrome,2023,South Dakota,0,FALSE,FALSE,South Dakota,0
+Hantavirus pulmonary syndrome,2023,Tennessee,0,FALSE,FALSE,Tennessee,0
+Hantavirus pulmonary syndrome,2023,Territories,0,FALSE,FALSE,Territories,0
+Hantavirus pulmonary syndrome,2023,Texas,0,FALSE,FALSE,Texas,0
+Hantavirus pulmonary syndrome,2023,U.S. Virgin Islands,0,FALSE,FALSE,U.S. Virgin Islands,0
+Hantavirus pulmonary syndrome,2023,Utah,2,FALSE,FALSE,Utah,2
+Hantavirus pulmonary syndrome,2023,Vermont,0,FALSE,FALSE,Vermont,0
+Hantavirus pulmonary syndrome,2023,Virginia,0,FALSE,FALSE,Virginia,0
+Hantavirus pulmonary syndrome,2023,Washington,2,FALSE,FALSE,Washington,2
+Hantavirus pulmonary syndrome,2023,West Virginia,0,FALSE,FALSE,West Virginia,0
+Hantavirus pulmonary syndrome,2023,Wisconsin,0,FALSE,FALSE,Wisconsin,0
+Hantavirus pulmonary syndrome,2023,Wyoming,0,FALSE,FALSE,Wyoming,0
