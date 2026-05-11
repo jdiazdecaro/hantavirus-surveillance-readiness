@@ -1,6 +1,6 @@
 # Gaps in Public Hantavirus Surveillance Data for Spillover Forecasting, United States
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20114844.svg)](https://doi.org/10.5281/zenodo.20114844)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20114843.svg)](https://doi.org/10.5281/zenodo.20114843)
 
 This repository contains R code for a public surveillance data-readiness assessment supporting a medRxiv preprint on hantavirus surveillance data in the United States. The analysis curates publicly available CDC WONDER NNDSS annual summary data for hantavirus pulmonary syndrome (HPS) and non-HPS hantavirus infection during 2016-2023, curates NEON rodent hantavirus serology data from 2014-2019, generates state-level readiness tables, and produces map figures comparing human HPS reports with open rodent serology coverage.
 
@@ -20,7 +20,7 @@ Please cite the archived Zenodo release once available:
   year         = {2026},
   publisher    = {Zenodo},
   version      = {v0.1.0},
-  doi          = {10.5281/zenodo.20114844},
+  doi          = {10.5281/zenodo.20114843},
   url          = {https://github.com/jdiazdecaro/hantavirus-surveillance-readiness}
 }
 ```

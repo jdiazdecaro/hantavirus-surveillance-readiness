@@ -11,7 +11,7 @@ version: v0.1.0
 date-released: "2026-05-10"
 repository-code: "https://github.com/jdiazdecaro/hantavirus-surveillance-readiness"
 license: MIT
-doi: "10.5281/zenodo.20114844"  # TODO: fill in after first Zenodo release
+doi: "10.5281/zenodo.20114843"
 keywords:
   - hantavirus
   - surveillance
